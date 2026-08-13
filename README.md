@@ -1,8 +1,30 @@
-﻿# GitHub CLI Demo
+﻿# GitHub CLI Demo 2026
 
-This is a demo repository created from the command line.
+Demonstration of GitHub CLI (gh) workflows and automation patterns.
 
-Created using:
-- Git
-- GitHub CLI
-- Windows Terminal
+## Overview
+
+A simple Python demo showcasing GitHub CLI usage for repository management, issue tracking, and automation workflows.
+
+## Features
+
+- GitHub CLI authentication examples
+- Repository management commands
+- Issue and PR automation
+- Workflow scripting patterns
+
+## Tech Stack
+
+- Python
+- GitHub CLI (gh)
+
+## Setup
+
+`ash
+gh auth login
+python hello.py
+`
+
+## License
+
+MIT
